@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catalogue | BELGERY Collection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="products">
+  <div class="grain"></div>
+  <header class="site-header liquid-glass" data-glass>
+    <a class="brand-mark" href="index.html"><span class="brand-symbol">✦</span><span>BELGERY</span></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="products.html" class="active">Catalogue</a><a href="custom-orders.html">Custom Orders</a></nav>
+    <a class="glass-button nav-cta" href="custom-orders.html">Custom Work</a>
+  </header>
+
+  <main>
+    <section class="page-hero catalogue-hero">
+      <div class="page-hero-bg"></div>
+      <div class="page-hero-copy reveal">
+        <p class="kicker">BELGERY catalogue</p>
+        <h1>Browse the pieces.</h1>
+        <p>Every product card below is pulled from Google Sheets. Update the sheet, refresh the site, and the catalogue changes.</p>
+      </div>
+    </section>
+    <section class="filter-shell">
+      <div class="filter-title">Collections</div>
+      <div class="collection-filters" id="collectionFilters"></div>
+    </section>
+    <section class="section-pad catalogue-wrap">
+      <div class="product-grid heritage-grid" id="productsGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><strong>BELGERY</strong><span>Catalogue</span></div><a href="index.html">Back home</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
